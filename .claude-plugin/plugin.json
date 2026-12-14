@@ -1,0 +1,11 @@
+{
+  "name": "pulse",
+  "version": "0.2.0",
+  "description": "Pulse: a live side panel showing what Claude sees and does, a streaming code feed, tool activity, context fill, and optional plan usage and prompt timing.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Aurora Mods"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/hadil-aroos/pulse"
+}

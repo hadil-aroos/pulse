@@ -1,0 +1,6 @@
+{
+  "name": "aurora-mods",
+  "owner": { "name": "Aurora Mods" },
+  "description": "Mods for Claude Code by Aurora Mods.",
+  "plugins": [{ "name": "pulse", "source": "./" }]
+}
